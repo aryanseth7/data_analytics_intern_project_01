@@ -120,5 +120,5 @@ The project includes an interactive dashboard where users can:
 
 ### 1️⃣ Clone Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/customer-retention-streamlit.git
+git clone https://github.com/aryanseth7/customer-retention-streamlit.git
 cd customer-retention-streamlit
