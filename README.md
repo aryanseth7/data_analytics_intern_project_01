@@ -107,7 +107,7 @@ The dataset contains **10,000 banking customers** with the following features:
 
 ## 📊 Streamlit Dashboard
 
-The project includes an interactive dashboard where users can:
+The project includes an interactive dashboard where users c222222222222an:
 
 - Filter customers by product count and activity
 - View churn rate dynamically
